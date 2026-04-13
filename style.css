@@ -10,32 +10,33 @@ body{
     font-family: Arial, sans-serif;
     background-color: hsl(0, 0%, 15%);
     border-radius: 15px;
-    max-width: 500px;
+    max-width: 400px;
     overflow: hidden;
 }
 #display{
     width: 100%;
-    padding: 20px;
-    font-size: 5rem;
+    padding: 18px 20px;
+    font-size: 4rem;
     text-align: left;
     border: none;
     background-color: hsl(0, 0%, 20%);
     color: white;
+    box-sizing: border-box;
 }
 #keys{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    padding: 25px;
-    gap: 15px;
+    padding: 20px;
+    gap: 12px;
 }
 button{
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
     border-radius: 50px;
     border: none;
     background-color: hsl(0, 0%, 30%);
     color: white;
-    font-size: 3rem;
+    font-size: 2rem;
     font-weight: bold;
     cursor: pointer;
 }
@@ -51,14 +52,8 @@ button:active{
 .operator-btn:hover{
     background-color: hsl(35, 100%, 65%);
 }
-.operator-btn:hover{
-    background-color: hsl(35, 100%, 65%);
-}
 .op-btn{
     background-color: hsl(0, 0%, 50%);
-}
-.op-btn:hover{
-    background-color: hsl(35, 00%, 65%);
 }
 .op-btn:hover{
     background-color: hsl(35, 0%, 65%);
